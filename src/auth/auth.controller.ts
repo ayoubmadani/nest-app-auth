@@ -1,7 +1,7 @@
 import { Body, Controller, Get, HttpCode, HttpStatus, Post, Req, Res, UseGuards } from "@nestjs/common";
 import { AuthService } from "./auth.service";
 import { LoginDto } from "./dto/login.dto";
-import { CreateUserDto } from "src/user/dto/create-user.dto";
+import { CreateUserDto } from "../user/dto/create-user.dto";
 import { VerifyEmailDto } from "./dto/verifyEmail.dto";
 import { ResetPasswordDto } from "./dto/resetPassword";
 import { AuthGuard } from "@nestjs/passport";

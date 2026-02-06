@@ -6,8 +6,7 @@ import { CreateUserDto } from './dto/create-user.dto';
 import { User, AuthProvider } from './entities/user.entity';
 import { UpdateUserDto } from './dto/update-user.dto';
 import { ConfigService } from '@nestjs/config';
-import { MailService } from 'src/mail/mail.service';
-import { ResetPasswordDto } from 'src/auth/dto/resetPassword';
+import { MailService } from '../mail/mail.service';
 import { ResetNewPassword } from './dto/reset-new-password.dto';
 
 @Injectable()

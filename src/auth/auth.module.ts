@@ -1,10 +1,10 @@
 import { Module } from "@nestjs/common";
 import { AuthController } from "./auth.controller";
 import { AuthService } from "./auth.service";
-import { UserModule } from "src/user/user.module"; 
+import { UserModule } from "../user/user.module"; 
 import { JwtModule } from "@nestjs/jwt";
 import { ConfigModule, ConfigService } from "@nestjs/config";
-import { MailModule } from "src/mail/mail.module";
+import { MailModule } from "../mail/mail.module";
 import { PassportModule } from "@nestjs/passport"; // 2. استورد PassportModule
 import { GoogleStrategy } from "./strategy/google.strategy";
 

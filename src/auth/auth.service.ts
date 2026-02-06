@@ -1,13 +1,13 @@
 import { BadRequestException, Injectable, NotFoundException } from "@nestjs/common";
 import { LoginDto } from "./dto/login.dto";
-import { UserService } from "src/user/user.service";
+import { UserService } from "../user/user.service";
 import { ConfigService } from "@nestjs/config";
 import { JwtService } from "@nestjs/jwt";
 import * as bcrypt from "bcrypt";
-import { AuthProvider } from "src/user/entities/user.entity";
-import { CreateUserDto } from "src/user/dto/create-user.dto";
-import { MailService } from "src/mail/mail.service";
-import { UpdateUserDto } from "src/user/dto/update-user.dto";
+import { AuthProvider } from "../user/entities/user.entity";
+import { CreateUserDto } from "../user/dto/create-user.dto";
+import { MailService } from "../mail/mail.service";
+import { UpdateUserDto } from "../user/dto/update-user.dto";
 import { VerifyEmailDto } from "./dto/verifyEmail.dto";
 import { ResetPasswordDto } from "./dto/resetPassword";
 
